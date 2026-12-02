@@ -1,0 +1,372 @@
+:root {
+  --color-background: #f5f7f6;
+  --color-surface: #ffffff;
+  --color-brand: #175c42;
+  --color-on-brand: #ffffff;
+  --color-text: #142d24;
+  --color-muted: #52665c;
+  --color-soft: #e5f1e9;
+  --color-border: #dfe7e2;
+  --layout-gap: 16px;
+  --layout-small-gap: 8px;
+  --layout-padding: 20px;
+  --layout-radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #eef1ef;
+  color: var(--color-text);
+  font-family: Inter, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  font: inherit;
+}
+
+.dashboard {
+  width: min(390px, 100vw);
+  min-height: 844px;
+  height: 100vh;
+  max-height: 844px;
+  background: var(--color-background);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--layout-gap);
+  padding: var(--layout-padding);
+  overflow: hidden;
+}
+
+.screen-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.status-bar {
+  width: 100%;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.status-bar span:first-child {
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.status-bar span:last-child {
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.screen-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.screen-header h1,
+.screen-header p,
+.section-title,
+.balance-card p,
+.budget-card p,
+.budget-amount,
+.transactions-list,
+.bottom-navigation {
+  margin: 0;
+}
+
+.screen-header h1 {
+  color: var(--color-text);
+  font-size: 26px;
+  line-height: 31px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.screen-header p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 17px;
+}
+
+.balance-card {
+  width: 100%;
+  min-height: 149px;
+  padding: 14px 16px 12px;
+  border-radius: var(--layout-radius);
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-small-gap);
+  overflow: hidden;
+}
+
+.balance-label {
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 500;
+}
+
+.balance-value {
+  font-size: 36px;
+  line-height: 43px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.balance-breakdown {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--layout-small-gap);
+  margin-top: 1px;
+}
+
+.balance-stat {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-small-gap);
+}
+
+.balance-stat span {
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.balance-stat strong {
+  font-size: 19px;
+  line-height: 23px;
+  font-weight: 700;
+}
+
+.action-button {
+  width: 100%;
+  height: 52px;
+  border: 0;
+  border-radius: var(--layout-radius);
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 19px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.section-title {
+  width: 100%;
+  min-height: 22px;
+  color: var(--color-text);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.budget-card {
+  width: 100%;
+  min-height: 116px;
+  padding: 14px 16px;
+  border-radius: var(--layout-radius);
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-small-gap);
+  overflow: hidden;
+}
+
+.budget-amount {
+  width: 100%;
+  height: 24px;
+  display: flex;
+  align-items: baseline;
+  gap: var(--layout-small-gap);
+  white-space: nowrap;
+}
+
+.budget-amount strong {
+  color: var(--color-text);
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 800;
+}
+
+.budget-amount span {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 17px;
+}
+
+.progress-track {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.progress-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 57.55%;
+  border-radius: 4px;
+  background: var(--color-brand);
+}
+
+.budget-left {
+  height: 14px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.transactions-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.transaction-row {
+  width: 100%;
+  height: 64px;
+  padding: 0 12px;
+  border-radius: var(--layout-radius);
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  gap: var(--layout-small-gap);
+}
+
+.category-badge {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  border-radius: 12px;
+  background: var(--color-soft);
+  color: var(--color-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.transaction-details {
+  min-width: 0;
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.transaction-details strong {
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 700;
+}
+
+.transaction-details span {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.transaction-amount {
+  flex: 0 0 auto;
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bottom-navigation {
+  width: 100%;
+  height: 58px;
+  flex: 0 0 58px;
+  border-radius: var(--layout-radius);
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  gap: var(--layout-small-gap);
+  overflow: hidden;
+}
+
+.nav-tab {
+  height: 58px;
+  flex: 1 1 0;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-tab.active {
+  color: var(--color-brand);
+}
+
+.nav-mark {
+  height: 18px;
+  font-size: 18px;
+  line-height: 18px;
+  font-weight: 800;
+}
+
+@media (max-width: 390px) {
+  body {
+    background: var(--color-background);
+  }
+
+  .dashboard {
+    width: 100%;
+  }
+}
+
+@media (max-height: 844px) {
+  .dashboard {
+    min-height: 100vh;
+    height: 100vh;
+  }
+}

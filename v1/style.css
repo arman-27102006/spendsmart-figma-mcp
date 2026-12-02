@@ -1,0 +1,325 @@
+:root {
+  --background: #f5f7f6;
+  --surface: #ffffff;
+  --brand: #175c42;
+  --text: #142d24;
+  --muted: #52665c;
+  --soft: #e5f1e9;
+  --track: #dfe7e2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #eef1ef;
+  color: var(--text);
+  font-family: Inter, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  font: inherit;
+}
+
+.dashboard {
+  width: 390px;
+  min-height: 844px;
+  background: var(--background);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.status-bar {
+  width: 350px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.status-bar .time {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.status-bar .currency {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.welcome {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 7px 0 10px;
+}
+
+.welcome h1,
+.welcome p,
+.section-title,
+.balance-card p,
+.budget-card p,
+.budget-values,
+.transactions,
+.bottom-nav {
+  margin: 0;
+}
+
+.welcome h1 {
+  font-size: 26px;
+  line-height: 31px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.welcome p {
+  font-size: 14px;
+  line-height: 17px;
+  color: var(--muted);
+}
+
+.balance-card {
+  width: 350px;
+  height: 149px;
+  padding: 14px 16px 12px;
+  border-radius: 16px;
+  background: var(--brand);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.balance-label {
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 500;
+}
+
+.balance-value {
+  font-size: 36px;
+  line-height: 43px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.balance-breakdown {
+  display: flex;
+  gap: 8px;
+  margin-top: 1px;
+}
+
+.balance-stat {
+  width: 152px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.balance-stat span {
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.balance-stat strong {
+  font-size: 19px;
+  line-height: 23px;
+  font-weight: 700;
+}
+
+.add-expense {
+  width: 350px;
+  height: 52px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 16px;
+  line-height: 19px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.section-title {
+  width: 350px;
+  height: 22px;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 700;
+}
+
+.budget-card {
+  width: 350px;
+  height: 116px;
+  border-radius: 16px;
+  background: var(--surface);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.budget-values {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  height: 24px;
+  white-space: nowrap;
+}
+
+.budget-values strong {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 800;
+}
+
+.budget-values span {
+  font-size: 14px;
+  line-height: 17px;
+  color: var(--muted);
+}
+
+.budget-track {
+  width: 318px;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--track);
+  overflow: hidden;
+}
+
+.budget-progress {
+  width: 183px;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--brand);
+}
+
+.budget-left {
+  height: 14px;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.transactions-title {
+  margin-top: 1px;
+}
+
+.transactions {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: hidden;
+}
+
+.transaction-row {
+  width: 350px;
+  height: 64px;
+  border-radius: 16px;
+  background: var(--surface);
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.transaction-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--soft);
+  color: var(--brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.transaction-details {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.transaction-details strong {
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 700;
+}
+
+.transaction-details span {
+  font-size: 12px;
+  line-height: 14px;
+  color: var(--muted);
+}
+
+.transaction-amount {
+  flex: 0 0 auto;
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bottom-nav {
+  width: 350px;
+  height: 58px;
+  border-radius: 16px;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.nav-item {
+  width: 108px;
+  height: 58px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-item.active {
+  color: var(--brand);
+}
+
+.nav-mark {
+  height: 18px;
+  font-size: 18px;
+  line-height: 18px;
+  font-weight: 800;
+}
